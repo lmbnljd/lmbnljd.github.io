@@ -1,0 +1,4 @@
+/* igasse lmbnljd projekti */
+#alumine {bottom: -100px; left: 50%; right: 50%; background-image: linear-gradient(#ffffff5a, #ffffff9a);
+		border-radius: 5px; border: solid 2px #ffffffff;   transform: translate(-50%, -50%); width: 220px; position: fixed; z-index: 1000;
+		animation: nt 1s ease 0.5s forwards; padding: 5px; text-align: center; height: 40px;}
