@@ -1,4 +1,6 @@
 /* igasse lmbnljd projekti */
 #alumine {bottom: -100px; left: 50%; right: 50%; background-image: linear-gradient(#ffffff5a, #ffffff9a);
-		border-radius: 5px; border: solid 2px #ffffffff;   transform: translate(-50%, -50%); width: 220px; position: fixed; z-index: 1000;
+		border-radius: 5px; border: solid 2px #ffffffff;   transform: translate(-50%, -50%); width: auto; position: fixed; z-index: 1000;
 		animation: nt 1s ease 0.5s forwards; padding: 5px; text-align: center; height: 40px;}
+@keyframes nt {
+		0% {bottom: -100px;} 75% {bottom: 0px;} 100% {bottom: -10px;}}
